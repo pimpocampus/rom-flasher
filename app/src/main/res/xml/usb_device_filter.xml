@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    USB device filter for ADB/Fastboot connections.
+    Covers common Android device vendor IDs for Samsung and Motorola.
+-->
+<resources>
+    <!-- Samsung (vendor id 0x04E8) -->
+    <usb-device vendor-id="1256" />
+    <!-- Motorola (vendor id 0x22B8) -->
+    <usb-device vendor-id="8888" />
+    <!-- Google (for Pixel reference, vendor id 0x18D1) -->
+    <usb-device vendor-id="6353" />
+    <!-- Generic Android ADB -->
+    <usb-device vendor-id="6353" product-id="4e26" />
+    <!-- Samsung in download mode -->
+    <usb-device vendor-id="1256" product-id="685c" />
+    <!-- Motorola in fastboot mode -->
+    <usb-device vendor-id="8888" product-id="2e82" />
+</resources>

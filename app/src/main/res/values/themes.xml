@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.RomFlasher" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.RomFlasher.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="postSplashScreenTheme">@style/Theme.RomFlasher</item>
+    </style>
+</resources>
