@@ -1,0 +1,120 @@
+<resources>
+    <string name="app_name">ROM Flasher</string>
+
+    <!-- Navigation Labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_roms">ROMs</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">Welcome to ROM Flasher</string>
+    <string name="home_subtitle">Flash ROMs, Install Recovery &amp; Root Your Device</string>
+    <string name="home_connected_device">Connected Device</string>
+    <string name="home_no_device">No Device Connected</string>
+    <string name="home_connect_device">Connect your device via USB to get started</string>
+    <string name="home_quick_actions">Quick Actions</string>
+
+    <!-- Device Detection -->
+    <string name="device_detection_title">Device Detection</string>
+    <string name="device_status_connected">Connected</string>
+    <string name="device_status_disconnected">Disconnected</string>
+    <string name="device_status_unauthorized">Unauthorized – Enable USB Debugging</string>
+    <string name="device_status_fastboot">Fastboot Mode</string>
+    <string name="device_status_download">Download Mode</string>
+    <string name="device_model">Model</string>
+    <string name="device_manufacturer">Manufacturer</string>
+    <string name="device_android_version">Android Version</string>
+    <string name="device_serial">Serial Number</string>
+    <string name="device_bootloader">Bootloader</string>
+    <string name="device_bootloader_locked">Locked</string>
+    <string name="device_bootloader_unlocked">Unlocked</string>
+
+    <!-- ROM Browser -->
+    <string name="rom_browser_title">Browse ROMs</string>
+    <string name="rom_flash_title">Flash ROM</string>
+    <string name="rom_flash_button">Flash Now</string>
+    <string name="rom_download">Download</string>
+    <string name="rom_select_file">Select ZIP File</string>
+    <string name="rom_compatible">Compatible</string>
+    <string name="rom_incompatible">Incompatible with your device</string>
+    <string name="rom_premium">Premium</string>
+    <string name="rom_free">Free</string>
+
+    <!-- Flash Operations -->
+    <string name="flash_progress_title">Flashing in Progress</string>
+    <string name="flash_progress_warning">Do NOT disconnect your device!</string>
+    <string name="flash_success">Flash Successful!</string>
+    <string name="flash_failed">Flash Failed</string>
+    <string name="flash_confirm_title">Confirm Flash</string>
+    <string name="flash_confirm_message">This will erase your device data. Make sure you have a backup. Continue?</string>
+    <string name="flash_wipe_data">Wipe Data / Factory Reset</string>
+    <string name="flash_wipe_cache">Wipe Cache Partition</string>
+    <string name="flash_reboot_after">Reboot After Flash</string>
+
+    <!-- Recovery -->
+    <string name="recovery_title">Recovery Installation</string>
+    <string name="recovery_twrp">TWRP Recovery</string>
+    <string name="recovery_orangefox">OrangeFox Recovery</string>
+    <string name="recovery_install">Install Recovery</string>
+    <string name="recovery_boot">Boot to Recovery</string>
+
+    <!-- Root Options -->
+    <string name="root_title">Root Device</string>
+    <string name="root_magisk">Magisk</string>
+    <string name="root_supersu">SuperSU</string>
+    <string name="root_install">Install Root</string>
+    <string name="root_status_rooted">Rooted</string>
+    <string name="root_status_not_rooted">Not Rooted</string>
+
+    <!-- Backup &amp; Restore -->
+    <string name="backup_title">Backup &amp; Restore</string>
+    <string name="backup_create">Create Backup</string>
+    <string name="backup_restore">Restore Backup</string>
+    <string name="backup_system">System</string>
+    <string name="backup_data">Data</string>
+    <string name="backup_boot">Boot</string>
+    <string name="backup_recovery">Recovery</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_premium">Premium Account</string>
+    <string name="settings_upgrade">Upgrade to Premium</string>
+    <string name="settings_adb_path">ADB/Fastboot Path</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+
+    <!-- Premium / IAP -->
+    <string name="premium_title">ROM Flasher Premium</string>
+    <string name="premium_subtitle">Unlock all features and premium ROMs</string>
+    <string name="premium_feature_roms">Access to 500+ Premium ROMs</string>
+    <string name="premium_feature_adfree">Ad-Free Experience</string>
+    <string name="premium_feature_priority">Priority Support</string>
+    <string name="premium_feature_advanced">Advanced Flash Options</string>
+    <string name="premium_feature_backup">Unlimited Cloud Backups</string>
+    <string name="premium_monthly">Monthly</string>
+    <string name="premium_yearly">Yearly (Save 40%%)</string>
+    <string name="premium_lifetime">Lifetime Access</string>
+
+    <!-- Errors -->
+    <string name="error_no_device">No device detected. Connect your device via USB.</string>
+    <string name="error_adb_not_found">ADB not found. Please install platform tools.</string>
+    <string name="error_bootloader_locked">Bootloader is locked. Unlock it first.</string>
+    <string name="error_network">Network error. Check your connection.</string>
+    <string name="error_incompatible_rom">This ROM is not compatible with your device.</string>
+    <string name="error_insufficient_space">Insufficient storage space on device.</string>
+
+    <!-- Common -->
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_continue">Continue</string>
+    <string name="loading">Loading…</string>
+    <string name="search_hint">Search ROMs, devices…</string>
+</resources>
