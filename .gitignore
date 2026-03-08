@@ -18,13 +18,15 @@ local.properties
 # Gradle
 .gradle/
 build/
-!gradle/wrapper/gradle-wrapper.jar
 
 # Java/Kotlin
 *.class
 *.jar
 *.war
 *.aar
+
+# Keep Gradle wrapper jar
+!gradle/wrapper/gradle-wrapper.jar
 
 # Room schema export (optional, keep if you want schema versioning)
 # app/schemas/
